@@ -1,3 +1,4 @@
+```
 from locust import HttpUser, TaskSet, task, between, constant
 
 class UserBehavior(TaskSet):
@@ -27,3 +28,4 @@ class WebsiteUser(HttpUser):
     max_wait = 2000
 
 
+```
